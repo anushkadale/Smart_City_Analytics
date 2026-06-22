@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+joblib
+folium
+streamlit-folium
+requests
+sqlite3-api
